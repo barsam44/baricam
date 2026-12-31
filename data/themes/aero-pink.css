@@ -1,0 +1,211 @@
+/* ============================================================
+   Frutiger Aero — Pink / Purple theme
+   Glossy glassy rose & violet Aero look
+   ============================================================ */
+
+* {
+    font-family: "Segoe UI", "Tahoma", "DejaVu Sans", sans-serif;
+    font-size: 10px;
+}
+
+/* ---- Window / root ---- */
+window {
+    background-color: #fce7f3;
+    color: #7d1a5e;
+}
+
+/* ---- HeaderBar ---- */
+headerbar {
+    background: linear-gradient(to bottom, #f9a8d4 0%, #f0abfc 45%, #e879f9 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px 10px 0 0;
+    box-shadow: 0 4px 12px rgba(216, 80, 166, 0.35);
+    padding: 6px 10px;
+}
+
+headerbar button {
+    background: rgba(255,255,255,0.18);
+    color: #ffffff;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.35);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.4),
+                0 1px 2px rgba(0,0,0,0.15);
+    min-width: 70px;
+    padding: 4px 8px;
+    font-weight: bold;
+}
+
+headerbar button:hover {
+    background: rgba(255,255,255,0.30);
+}
+
+headerbar combobox {
+    background: rgba(255,255,255,0.22);
+    color: #ffffff;
+    border-radius: 6px;
+    border: 1px solid rgba(255,255,255,0.4);
+    padding: 2px 6px;
+}
+
+/* ---- Frames ---- */
+frame {
+    border: 1px solid #f0abfc;
+    border-radius: 10px;
+    color: #be185d;
+    font-weight: bold;
+}
+
+frame > .label {
+    border: none;
+    color: #be185d;
+    font-weight: bold;
+}
+
+.frame > box {
+    background: linear-gradient(135deg, #fdf2f8 0%, #fce7f3 100%);
+    border-radius: 12px;
+}
+
+/* ---- Buttons ---- */
+button {
+    background: linear-gradient(to bottom, #fbcfe8 0%, #f9a8d4 45%, #f0abfc 100%);
+    color: #7d1a5e;
+    border-radius: 8px;
+    border: 1px solid #db2777;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.55),
+                0 2px 6px rgba(219, 39, 119, 0.25);
+    font-weight: bold;
+    padding: 6px 10px;
+    min-height: 30px;
+}
+
+button:hover {
+    background: linear-gradient(to bottom, #fce7f3 0%, #fbcfe8 100%);
+    border-color: #be185d;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.7),
+                0 2px 8px rgba(219, 39, 119, 0.35);
+}
+
+button:active {
+    background: linear-gradient(to bottom, #f0abfc 0%, #e879f9 100%);
+    box-shadow: inset 0 2px 4px rgba(190, 24, 93, 0.3);
+}
+
+button.recording {
+    background: linear-gradient(to bottom, #fd6d9b 0%, #db2777 60%, #9d174d 100%);
+    color: #ffffff;
+    border: 1px solid #9d174d;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.5),
+                0 2px 8px rgba(219, 39, 119, 0.35);
+}
+
+button.recording:hover {
+    background: linear-gradient(to bottom, #fda4af 0%, #f472b6 100%);
+}
+
+/* ---- Scales ---- */
+scale trough {
+    background: linear-gradient(to bottom, #fce7f3 0%, #fbcfe8 100%);
+    border-radius: 6px;
+    border: 1px solid #f0abfc;
+    min-height: 8px;
+}
+
+scale slider {
+    background: linear-gradient(to bottom, #ffffff 0%, #fbcfe8 100%);
+    border: 1px solid #be185d;
+    border-radius: 6px;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.7),
+                0 1px 3px rgba(190, 24, 93, 0.2);
+    min-width: 16px;
+    min-height: 16px;
+}
+
+/* ---- CheckButtons ---- */
+checkbutton {
+    color: #7d1a5e;
+    font-weight: bold;
+}
+
+checkbutton:checked {
+    color: #be185d;
+}
+
+/* ---- Gallery ---- */
+flowbox > box {
+    background: rgba(255,255,255,0.5);
+    border-radius: 8px;
+    border: 1px solid #f0abfc;
+    padding: 6px;
+    box-shadow: 0 2px 6px rgba(190, 24, 93, 0.1);
+}
+
+flowbox > box label {
+    color: #9d174d;
+    font-size: 9px;
+    font-weight: bold;
+}
+
+eventbox {
+    border-radius: 6px;
+}
+
+eventbox:hover {
+    background: rgba(219, 39, 119, 0.15);
+}
+
+/* ---- Labels ---- */
+label {
+    color: #9d174d;
+}
+
+.status-label {
+    color: #be185d;
+    font-weight: bold;
+}
+
+/* ---- Color-effect toggle buttons ---- */
+button.effect-btn:checked {
+    background: linear-gradient(to bottom, #fce7f3 0%, #f472b6 45%, #db2777 100%);
+    color: #ffffff;
+    border: 1px solid #9d174d;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.8),
+                0 0 8px rgba(244, 114, 182, 0.65);
+}
+
+button.effect-btn:checked:hover {
+    background: linear-gradient(to bottom, #fdf2f8 0%, #f9a8d4 100%);
+}
+
+flowbox {
+    background: transparent;
+}
+
+/* ---- Scrollbars ---- */
+scrollbar {
+    background: rgba(249, 168, 212, 0.4);
+    border-radius: 6px;
+    min-width: 10px;
+}
+
+scrollbar slider {
+    background: linear-gradient(to bottom, #fbcfe8 0%, #f0abfc 100%);
+    border-radius: 6px;
+    border: 1px solid #db2777;
+}
+
+/* ---- Paned ---- */
+paned separator {
+    background: linear-gradient(to bottom, #f0abfc, #fbcfe8);
+    border-radius: 4px;
+    min-width: 6px;
+}
+
+entry, combobox {
+    background: rgba(255,255,255,0.7);
+    border-radius: 6px;
+    border: 1px solid #f0abfc;
+    color: #7d1a5e;
+    padding: 4px;
+}

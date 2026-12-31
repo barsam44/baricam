@@ -1,0 +1,9 @@
+# Build artifacts / intermediate output
+AppDir/
+build-i386/
+squashfs-root/
+src/*.o
+src/main.c
+src/cameracore.c
+aero-camera
+*.log
